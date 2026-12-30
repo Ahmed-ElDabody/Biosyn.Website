@@ -1,30 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>document.documentElement.className="js"</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Products | Biosyn Pharmaceuticals</title>
-  <meta name="description" content="Explore Biosyn's nasal-care portfolio: Calmare Spray, Calmare Plus, and Panmist Gel. Manufactured to EDA-notified standards." />
-  <meta name="theme-color" content="#0A2540" />
+  <meta name="description" content="Explore Biosyn products: Revozime alpha-amylase syrup, Calmare and Calmare Plus nasal sprays, and Panmist nasal gel. Made in GMP-certified facilities in Egypt." />
+  <meta name="theme-color" content="#225CA6" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Products | Biosyn Pharmaceuticals" />
-  <meta property="og:description" content="Explore Biosyn's nasal-care portfolio: Calmare Spray, Calmare Plus, and Panmist Gel. Manufactured to EDA-notified standards." />
+  <meta property="og:description" content="Explore Biosyn products: Revozime alpha-amylase syrup, Calmare and Calmare Plus nasal sprays, and Panmist nasal gel. Made in GMP-certified facilities in Egypt." />
   <meta property="og:image" content="https://biosyn-ph.com/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:url" content="https://biosyn-ph.com/products" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/lucide@latest" defer></script>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="page.css" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/page.css" />
   <link rel="canonical" href="https://biosyn-ph.com/products" />
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q5EGBFZR3Z"></script>
@@ -36,7 +32,8 @@
     "itemListElement": [
       {"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Calmare Spray","description":"Isotonic nasal spray for daily nasal hygiene and gentle moisturization.","brand":{"@type":"Brand","name":"Biosyn Pharmaceuticals"},"category":"Nasal care","image":"https://biosyn-ph.com/assets/calmare.webp"}},
       {"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Calmare Plus Spray","description":"Hypertonic nasal spray for active relief of nasal congestion.","brand":{"@type":"Brand","name":"Biosyn Pharmaceuticals"},"category":"Nasal care","image":"https://biosyn-ph.com/assets/calmare-plus.webp"}},
-      {"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Panmist Gel","description":"Nasal gel for sustained moisturization of the nasal mucosa.","brand":{"@type":"Brand","name":"Biosyn Pharmaceuticals"},"category":"Nasal care","image":"https://biosyn-ph.com/assets/panmist.webp"}}
+      {"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Panmist Gel","description":"Nasal gel for sustained moisturization of the nasal mucosa.","brand":{"@type":"Brand","name":"Biosyn Pharmaceuticals"},"category":"Nasal care","image":"https://biosyn-ph.com/assets/panmist.webp"}},
+{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"Revozime Syrup","description":"Alpha-amylase digestive enzyme syrup, dietary supplement, strawberry flavor, 120 ml.","brand":{"@type":"Brand","name":"Biosyn Pharmaceuticals"},"category":"Dietary supplement","image":"https://biosyn-ph.com/assets/revozime.webp"}}
     ]
   }
   </script>
@@ -44,43 +41,42 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" id="scrollProgress"></div>
-  <nav class="nav" id="nav">
+  <nav class="nav" id="nav" aria-label="Main">
     <div class="container">
       <div class="nav-inner">
         <a href="/" class="nav-logo" aria-label="Biosyn Pharmaceuticals home">
-          <img src="assets/logo.png" alt="Biosyn Pharmaceuticals" />
+          <img src="/assets/logo.svg" width="1728" height="389" alt="Biosyn Pharmaceuticals" />
         </a>
         <ul class="nav-menu">
           <li><a class="nav-link" href="/">Home</a></li>
           <li><a class="nav-link" href="/about">About</a></li>
-          <li><a class="nav-link active" href="/products">Products</a></li>
+          <li><a class="nav-link active" aria-current="page" href="/products">Products</a></li>
           <li><a class="nav-link" href="/pipeline">Pipeline</a></li>
           <li><a class="nav-link" href="/resources">Resources</a></li>
           <li><a class="nav-link" href="/newsroom">Newsroom</a></li>
           <li><a class="nav-link" href="/careers">Careers</a></li>
           <li><a class="nav-link" href="/partners">Partners</a></li>
-          <li><a class="nav-link" href="/contact">Contact</a></li>
         </ul>
         <div class="nav-cta">
           <a href="/contact" class="btn btn-primary">
             Contact Us
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
-          <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+          <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMobile"><span></span><span></span><span></span></button>
         </div>
       </div>
     </div>
   </nav>
-  <aside class="nav-mobile" id="navMobile">
-    <a class="" href="/">Home</a>
-    <a class="" href="/about">About</a>
+  <aside class="nav-mobile" id="navMobile" aria-label="Mobile menu">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
     <a class="active" href="/products">Products</a>
-    <a class="" href="/pipeline">Pipeline</a>
-    <a class="" href="/resources">Resources</a>
-    <a class="" href="/newsroom">Newsroom</a>
-    <a class="" href="/careers">Careers</a>
-    <a class="" href="/partners">Partners</a>
-    <a class="" href="/contact">Contact</a>
+    <a href="/pipeline">Pipeline</a>
+    <a href="/resources">Resources</a>
+    <a href="/newsroom">Newsroom</a>
+    <a href="/careers">Careers</a>
+    <a href="/partners">Partners</a>
+    <a href="/contact">Contact</a>
     <a href="/contact" class="btn btn-primary">Get in Touch
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
     </a>
@@ -97,10 +93,10 @@
       <div class="page-hero-text">
         <div class="breadcrumb"><a href="/">Home</a><span class="sep">/</span><span>Products</span></div>
         <h1>Products available <span class="accent">in market today.</span></h1>
-        <p class="lead">A focused portfolio of nasal-care and otolaryngology solutions — formulated for safety, designed for everyday use, and manufactured to EDA-notified standards.</p>
+        <p class="lead">Nasal-care products and a digestive-enzyme syrup for children and adults — designed for everyday use, made in GMP-certified facilities, and notified with the Egyptian Drug Authority (EDA).</p>
       </div>
       <div class="page-hero-photo page-hero-photo-rect">
-        <img src="assets/products-photo.webp" alt="Biosyn-branded pharmacy counter with two pharmacists" />
+        <img width="1200" height="750" src="/assets/products-photo.webp" alt="Biosyn-branded pharmacy counter with two pharmacists" />
       </div>
     </div></div>
   </section>
@@ -109,36 +105,45 @@
   <section class="section">
     <div class="container">
       <div class="products-grid">
-        <article class="product-card" data-animate>
-          <div class="product-media"><img src="assets/calmare.webp" alt="Calmare Spray — Isotonic Nasal Spray" loading="lazy"/></div>
+        <article class="product-card" id="revozime" data-animate>
+          <div class="product-media product-media-rev"><span class="product-new">New · November 2026</span><img width="800" height="960" src="/assets/revozime.webp" alt="Revozime syrup, 120 ml, strawberry flavor: box and bottle" loading="lazy"/></div>
+          <div class="product-info">
+            <div class="product-cat">Digestive Enzyme · Dietary Supplement</div>
+            <h3 class="product-name"><span>Revo<span style="color:#D62A2A;">zime</span></span> <span class="product-variant">Syrup</span></h3>
+            <p class="product-desc">Alpha-amylase enzyme syrup in a strawberry flavor children enjoy, with a measuring cup for easy dosing.</p>
+            <dl class="product-specs"><div><dt>Active</dt><dd>Alpha-amylase</dd></div><div><dt>Volume</dt><dd>120 ml</dd></div><div><dt>Price</dt><dd>68 EGP</dd></div></dl>
+          </div>
+        </article>
+        <article class="product-card" id="calmare" data-animate>
+          <div class="product-media"><img width="720" height="900" src="/assets/calmare.webp" alt="Calmare Spray — Isotonic Nasal Spray" loading="lazy"/></div>
           <div class="product-info">
             <div class="product-cat"><span class="cat-dot cat-blue"></span> Otolaryngology · Nasal Care</div>
-            <h3 class="product-name" style="color:#1E5FBF;">Calmare <span class="product-variant">Spray</span></h3>
+            <h3 class="product-name" style="color:#225CA6;">Calmare <span class="product-variant">Spray</span></h3>
             <p class="product-desc">Isotonic nasal spray — moisturizing and soothing. A gentle daily-care solution for nasal hygiene and comfort.</p>
             <dl class="product-specs"><div><dt>Type</dt><dd>Isotonic</dd></div><div><dt>Volume</dt><dd>130 ml</dd></div><div><dt>Use</dt><dd>Daily Care</dd></div></dl>
           </div>
         </article>
-        <article class="product-card" data-animate>
-          <div class="product-media product-media-2"><img src="assets/calmare-plus.webp" alt="Calmare Plus Spray — Hypertonic Nasal Spray" loading="lazy"/></div>
+        <article class="product-card" id="calmare-plus" data-animate>
+          <div class="product-media product-media-2"><img width="720" height="900" src="/assets/calmare-plus.webp" alt="Calmare Plus Spray — Hypertonic Nasal Spray" loading="lazy"/></div>
           <div class="product-info">
             <div class="product-cat"><span class="cat-dot cat-teal"></span> Otolaryngology · Nasal Care</div>
-            <h3 class="product-name" style="color:#14B8A6;">Calmare Plus <span class="product-variant">Spray</span></h3>
+            <h3 class="product-name" style="color:#1F7A55;">Calmare Plus <span class="product-variant">Spray</span></h3>
             <p class="product-desc">Hypertonic nasal spray — moisturizing and soothing with enhanced concentration for active relief during congestion.</p>
             <dl class="product-specs"><div><dt>Type</dt><dd>Hypertonic</dd></div><div><dt>Volume</dt><dd>130 ml</dd></div><div><dt>Use</dt><dd>Active Relief</dd></div></dl>
           </div>
         </article>
-        <article class="product-card" data-animate>
-          <div class="product-media product-media-3"><img src="assets/panmist.webp" alt="Panmist Gel — Nasal Gel" loading="lazy"/></div>
+        <article class="product-card" id="panmist" data-animate>
+          <div class="product-media product-media-3"><img width="900" height="720" src="/assets/panmist.webp" alt="Panmist Gel — Nasal Gel" loading="lazy"/></div>
           <div class="product-info">
             <div class="product-cat"><span class="cat-dot cat-cyan"></span> Otolaryngology · Nasal Care</div>
-            <h3 class="product-name" style="color:#38BDF8;">Panmist <span class="product-variant">Gel</span></h3>
+            <h3 class="product-name" style="color:#225CA6;">Panmist <span class="product-variant">Gel</span></h3>
             <p class="product-desc">A moisturizing and soothing nasal gel for sustained hydration — formulated for sensitive nasal passages.</p>
             <dl class="product-specs"><div><dt>Type</dt><dd>Nasal Gel</dd></div><div><dt>Weight</dt><dd>15 g</dd></div><div><dt>Use</dt><dd>Sustained</dd></div></dl>
           </div>
         </article>
       </div>
       <div style="margin-top:48px; padding:26px 36px; background:var(--canvas-tint); border-radius:var(--radius); display:flex; justify-content:space-between; align-items:center; gap:28px; flex-wrap:wrap;" data-animate>
-        <p style="color:var(--muted); font-size:0.95rem; max-width:60ch;">All products are manufactured under EDA-notified standards and follow strict pharmaceutical quality protocols.</p>
+        <p style="color:var(--muted); font-size:0.95rem; max-width:60ch;">All products are notified with the Egyptian Drug Authority (EDA) and made under strict quality protocols. Always read the leaflet and use as directed.</p>
         <a href="/contact" class="btn btn-ghost">Request Product Information
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </div>
@@ -147,7 +152,7 @@
 
   <!-- SEA BAND -->
   <section class="media-band sea-band" aria-label="Gentle nasal care inspired by the sea">
-    <img src="assets/products-sea.webp" alt="Turquoise sea meeting soft sand" loading="lazy" />
+    <img width="1600" height="520" src="/assets/products-sea.webp" alt="Turquoise sea meeting soft sand" loading="lazy" />
     <div class="band-cap">
       <span class="eyebrow">Gentle by nature</span>
       <h3>Soothing nasal care, inspired by the purity of the sea.</h3>
@@ -163,19 +168,19 @@
       </div>
       <div class="ta-grid">
         <article class="ta-card" data-animate>
-          <div class="ta-visual"><img src="assets/ta-pediatrics.webp" alt="Pediatrician gently examining an infant" loading="lazy"/></div>
-          <div class="ta-content"><span class="ta-tag">Specialty 01</span><h3>Pediatrics</h3><p>Gentle dosing, palatable formulations, and absolute safety — medications built for smaller patients, not adapted from adults.</p>
-            <ul class="ta-features"><li><i data-lucide="check-circle-2"></i> Age-appropriate formulations</li><li><i data-lucide="check-circle-2"></i> Pediatric-safe excipients</li><li><i data-lucide="check-circle-2"></i> Palatability research</li><li><i data-lucide="check-circle-2"></i> Accurate dosing</li></ul></div>
+          <div class="ta-visual"><img width="800" height="800" src="/assets/ta-pediatrics.webp" alt="Pediatrician gently examining an infant" loading="lazy"/></div>
+          <div class="ta-content"><span class="ta-tag">Specialty 01</span><h3>Pediatrics</h3><p>Gentle dosing, palatable formulations, and a safety-first approach — medications built for smaller patients, not adapted from adults.</p>
+            <ul class="ta-features"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Age-appropriate formulations</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Pediatric-safe excipients</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Palatability research</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Accurate dosing</li></ul></div>
         </article>
         <article class="ta-card ta-card-alt" data-animate>
-          <div class="ta-visual"><img src="assets/ta-ent.webp" alt="A mother gently applying nasal spray to her child" loading="lazy"/></div>
+          <div class="ta-visual"><img width="800" height="800" src="/assets/ta-ent.webp" alt="A mother gently applying nasal spray to her child" loading="lazy"/></div>
           <div class="ta-content"><span class="ta-tag">Specialty 02</span><h3>Otolaryngology</h3><p>Our ENT portfolio focuses on nasal care: isotonic and hypertonic sprays, soothing gels, and formulations that bring measurable relief.</p>
-            <ul class="ta-features"><li><i data-lucide="check-circle-2"></i> Isotonic &amp; hypertonic</li><li><i data-lucide="check-circle-2"></i> Mucosal-friendly</li><li><i data-lucide="check-circle-2"></i> Sustained-release gels</li><li><i data-lucide="check-circle-2"></i> Rhinitis solutions</li></ul></div>
+            <ul class="ta-features"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Isotonic &amp; hypertonic</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Mucosal-friendly</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Sustained-release gels</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Rhinitis solutions</li></ul></div>
         </article>
         <article class="ta-card ta-card-pulmo" data-animate>
-          <div class="ta-visual"><img src="assets/ta-pulmonology.webp" alt="A mother giving her child soothing respiratory syrup" loading="lazy"/></div>
+          <div class="ta-visual"><img width="800" height="800" src="/assets/ta-pulmonology.webp" alt="A mother giving her child soothing respiratory syrup" loading="lazy"/></div>
           <div class="ta-content"><span class="ta-tag">Specialty 03</span><h3>Pulmonology</h3><p>Respiratory and chest care formulations engineered for efficacy, tolerability, and patient adherence — addressing everyday respiratory health needs.</p>
-            <ul class="ta-features"><li><i data-lucide="check-circle-2"></i> Respiratory formulations</li><li><i data-lucide="check-circle-2"></i> Chest &amp; airway care</li><li><i data-lucide="check-circle-2"></i> Mucolytic science</li><li><i data-lucide="check-circle-2"></i> Adherence-focused</li></ul></div>
+            <ul class="ta-features"><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Respiratory formulations</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Chest &amp; airway care</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Mucolytic science</li><li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></svg> Adherence-focused</li></ul></div>
         </article>
       </div>
     </div>
@@ -185,7 +190,7 @@
   <section class="section">
     <div class="container"><div class="cta-band" data-animate>
       <h2>Looking for what's next?</h2>
-      <p>Discover the nine compounds currently advancing through our development pipeline.</p>
+      <p>Discover the eight compounds currently advancing through our development pipeline.</p>
       <a href="/pipeline" class="btn btn-light">View Pipeline
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div></div>
@@ -196,7 +201,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <img src="assets/logo-white.png" alt="Biosyn Pharmaceuticals" class="footer-logo" />
+          <img src="/assets/logo-white.svg" width="1728" height="389" alt="Biosyn Pharmaceuticals" class="footer-logo" />
           <p>A commitment towards better health.</p>
           <div class="footer-socials">
             <a href="https://www.facebook.com/share/1N5hrjsTDB/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-fb"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.08 24 18.09 24 12.07Z"/></svg></a>
@@ -220,17 +225,21 @@
         <div class="footer-col">
           <h5>Connect</h5>
           <a href="/partners">Partners</a>
+          <a href="/contact#report">Report a Side Effect</a>
           <a href="tel:+201000492070">+20 100 049 2070</a>
-          <a href="mailto:Info@biosyn-ph.com">Info@biosyn-ph.com</a>
+          <a href="mailto:info@biosyn-ph.com">info@biosyn-ph.com</a>
           <span class="footer-static">Cairo, Egypt</span>
         </div>
         <div class="footer-col footer-newsletter">
           <h5>Stay Updated</h5>
           <p>Get pipeline updates and company news.</p>
-          <form class="footer-form">
-            <input type="email" placeholder="your@email.com" required />
+          <form class="footer-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="newsletter" />
+            <p class="hidden-field"><label>Leave empty: <input name="bot-field" /></label></p>
+            <input type="email" name="email" placeholder="Your email" aria-label="Email address" autocomplete="email" required />
             <button type="submit" aria-label="Subscribe"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
           </form>
+          <p class="footer-form-msg" role="status" aria-live="polite"></p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -243,6 +252,6 @@
       </div>
     </div>
   </footer>
-  <script src="script.js" defer></script>
+  <script src="/script.js" defer></script>
 </body>
 </html>

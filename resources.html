@@ -1,30 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>document.documentElement.className="js"</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Resources | Biosyn Pharmaceuticals</title>
   <meta name="description" content="Treatment articles, clinical guidelines, and case studies from Biosyn Pharmaceuticals." />
-  <meta name="theme-color" content="#0A2540" />
+  <meta name="theme-color" content="#225CA6" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Resources | Biosyn Pharmaceuticals" />
   <meta property="og:description" content="Treatment articles, clinical guidelines, and case studies from Biosyn Pharmaceuticals." />
-  <meta property="og:image" content="https://biosyn-ph.com/assets/og-image.jpg" />
+  <meta property="og:image" content="/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:url" content="https://biosyn-ph.com/resources" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <link rel="manifest" href="site.webmanifest" />
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
-  <script src="https://unpkg.com/lucide@latest" defer></script>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="page.css" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/svg+xml" href="/assets/mark.svg" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/page.css" />
   <link rel="canonical" href="https://biosyn-ph.com/resources" />
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q5EGBFZR3Z"></script>
@@ -33,43 +29,42 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" id="scrollProgress"></div>
-  <nav class="nav" id="nav">
+  <nav class="nav" id="nav" aria-label="Main">
     <div class="container">
       <div class="nav-inner">
         <a href="/" class="nav-logo" aria-label="Biosyn Pharmaceuticals home">
-          <img src="assets/logo.png" alt="Biosyn Pharmaceuticals" />
+          <img src="/assets/logo.svg" width="1728" height="389" alt="Biosyn Pharmaceuticals" />
         </a>
         <ul class="nav-menu">
           <li><a class="nav-link" href="/">Home</a></li>
           <li><a class="nav-link" href="/about">About</a></li>
           <li><a class="nav-link" href="/products">Products</a></li>
           <li><a class="nav-link" href="/pipeline">Pipeline</a></li>
-          <li><a class="nav-link active" href="/resources">Resources</a></li>
+          <li><a class="nav-link active" aria-current="page" href="/resources">Resources</a></li>
           <li><a class="nav-link" href="/newsroom">Newsroom</a></li>
           <li><a class="nav-link" href="/careers">Careers</a></li>
           <li><a class="nav-link" href="/partners">Partners</a></li>
-          <li><a class="nav-link" href="/contact">Contact</a></li>
         </ul>
         <div class="nav-cta">
           <a href="/contact" class="btn btn-primary">
             Contact Us
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
-          <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+          <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMobile"><span></span><span></span><span></span></button>
         </div>
       </div>
     </div>
   </nav>
-  <aside class="nav-mobile" id="navMobile">
-    <a class="" href="/">Home</a>
-    <a class="" href="/about">About</a>
-    <a class="" href="/products">Products</a>
-    <a class="" href="/pipeline">Pipeline</a>
+  <aside class="nav-mobile" id="navMobile" aria-label="Mobile menu">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/products">Products</a>
+    <a href="/pipeline">Pipeline</a>
     <a class="active" href="/resources">Resources</a>
-    <a class="" href="/newsroom">Newsroom</a>
-    <a class="" href="/careers">Careers</a>
-    <a class="" href="/partners">Partners</a>
-    <a class="" href="/contact">Contact</a>
+    <a href="/newsroom">Newsroom</a>
+    <a href="/careers">Careers</a>
+    <a href="/partners">Partners</a>
+    <a href="/contact">Contact</a>
     <a href="/contact" class="btn btn-primary">Get in Touch
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
     </a>
@@ -86,10 +81,10 @@
       <div class="page-hero-text">
       <div class="breadcrumb"><a href="/">Home</a><span class="sep">/</span><span>Resources</span></div>
       <h1>Knowledge that <span class="accent">moves care forward.</span></h1>
-      <p class="lead">Explore our library of treatment articles, clinical guidelines, and real-world case studies — built for healthcare professionals, partners, and curious minds.</p>
+      <p class="lead">Clear, practical articles on nasal care and children&rsquo;s respiratory health — written for families, pharmacists, and healthcare professionals.</p>
     </div>
       <div class="page-hero-photo page-hero-photo-rect">
-        <img src="assets/resources-photo.webp" alt="Knowledge resources" />
+        <img width="1100" height="682" src="/assets/resources-photo.webp" alt="Hands turning the pages of a medical book" />
       </div>
     </div></div>
   </section>
@@ -99,20 +94,20 @@
     <div class="container">
       <div class="res-grid">
         <a class="res-card" href="/articles/daily-nasal-hygiene" data-animate>
-          <div class="res-card-media"><img src="https://biosyn-ph.com/assets/photo-1577896852336-e749dd04f202.webp" alt="Daily nasal hygiene" loading="lazy" /><span class="res-type-pill">Treatment &amp; Article</span></div>
-          <div class="res-card-body"><div class="res-meta"><span>Otolaryngology</span><span class="res-dot"></span><span>4 min read</span></div><h3>Daily Nasal Hygiene</h3><p>The nose is the one filter we forget to clean — and the simple daily habit that keeps it working.</p><span class="res-link">Read article <i data-lucide="arrow-right"></i></span></div>
+          <div class="res-card-media"><img width="1600" height="2000" src="/assets/photo-1577896852336-e749dd04f202.webp" alt="Daily nasal hygiene" loading="lazy" /><span class="res-type-pill">Nasal care</span></div>
+          <div class="res-card-body"><div class="res-meta"><span>Otolaryngology</span><span class="res-dot"></span><span>4 min read</span></div><h3>Daily Nasal Hygiene</h3><p>The nose is the one filter we forget to clean — and the simple daily habit that keeps it working.</p><span class="res-link">Read article <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></span></div>
         </a>
         <a class="res-card" href="/articles/nasal-congestion" data-animate>
-          <div class="res-card-media"><img src="https://biosyn-ph.com/assets/photo-1531353826977-0941b4779a1c.webp" alt="Relief from nasal congestion" loading="lazy" /><span class="res-type-pill">Treatment &amp; Article</span></div>
-          <div class="res-card-body"><div class="res-meta"><span>Otolaryngology</span><span class="res-dot"></span><span>5 min read</span></div><h3>Nasal Congestion</h3><p>A blocked nose steals sleep and focus. What actually clears it — and what to avoid.</p><span class="res-link">Read article <i data-lucide="arrow-right"></i></span></div>
+          <div class="res-card-media"><img width="1600" height="1067" src="/assets/photo-1531353826977-0941b4779a1c.webp" alt="Relief from nasal congestion" loading="lazy" /><span class="res-type-pill">Nasal care</span></div>
+          <div class="res-card-body"><div class="res-meta"><span>Otolaryngology</span><span class="res-dot"></span><span>5 min read</span></div><h3>Nasal Congestion</h3><p>A blocked nose steals sleep and focus. What actually clears it — and what to avoid.</p><span class="res-link">Read article <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></span></div>
         </a>
         <a class="res-card" href="/articles/nasal-dryness" data-animate>
-          <div class="res-card-media"><img src="assets/article-nasal-dryness.webp" alt="Soothing nasal dryness at home" loading="lazy" /><span class="res-type-pill">Treatment &amp; Article</span></div>
-          <div class="res-card-body"><div class="res-meta"><span>Otolaryngology</span><span class="res-dot"></span><span>4 min read</span></div><h3>Nasal Dryness</h3><p>Itching, crusts, a burning feeling — a dry nose is a quiet comfort-killer, and the fix is gentle.</p><span class="res-link">Read article <i data-lucide="arrow-right"></i></span></div>
+          <div class="res-card-media"><img width="1600" height="1000" src="/assets/article-nasal-dryness.webp" alt="Soothing nasal dryness at home" loading="lazy" /><span class="res-type-pill">Nasal care</span></div>
+          <div class="res-card-body"><div class="res-meta"><span>Otolaryngology</span><span class="res-dot"></span><span>4 min read</span></div><h3>Nasal Dryness</h3><p>Itching, crusts, a burning feeling — a dry nose is a quiet comfort-killer, and the fix is gentle.</p><span class="res-link">Read article <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></span></div>
         </a>
         <a class="res-card" href="/articles/recurrent-colds-children" data-animate>
-          <div class="res-card-media"><img src="https://biosyn-ph.com/assets/photo-1509062522246-3755977927d7.webp" alt="Recurrent colds in school-age children" loading="lazy" /><span class="res-type-pill">Pediatrics</span></div>
-          <div class="res-card-body"><div class="res-meta"><span>Pediatrics · ENT</span><span class="res-dot"></span><span>5 min read</span></div><h3>Recurrent Colds in School-Age Children</h3><p>If your child catches a new cold every other week, you're not imagining it — here's what helps.</p><span class="res-link">Read article <i data-lucide="arrow-right"></i></span></div>
+          <div class="res-card-media"><img width="1600" height="996" src="/assets/photo-1509062522246-3755977927d7.webp" alt="Recurrent colds in school-age children" loading="lazy" /><span class="res-type-pill">Pediatrics</span></div>
+          <div class="res-card-body"><div class="res-meta"><span>Pediatrics · ENT</span><span class="res-dot"></span><span>5 min read</span></div><h3>Recurrent Colds in School-Age Children</h3><p>If your child catches a new cold every other week, you're not imagining it — here's what helps.</p><span class="res-link">Read article <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></span></div>
         </a>
       </div>
       <div style="text-align:center; margin-top:48px;" data-animate>
@@ -128,7 +123,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <img src="assets/logo-white.png" alt="Biosyn Pharmaceuticals" class="footer-logo" />
+          <img src="/assets/logo-white.svg" width="1728" height="389" alt="Biosyn Pharmaceuticals" class="footer-logo" />
           <p>A commitment towards better health.</p>
           <div class="footer-socials">
             <a href="https://www.facebook.com/share/1N5hrjsTDB/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" class="social-fb"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.08 24 18.09 24 12.07Z"/></svg></a>
@@ -152,17 +147,21 @@
         <div class="footer-col">
           <h5>Connect</h5>
           <a href="/partners">Partners</a>
+          <a href="/contact#report">Report a Side Effect</a>
           <a href="tel:+201000492070">+20 100 049 2070</a>
-          <a href="mailto:Info@biosyn-ph.com">Info@biosyn-ph.com</a>
+          <a href="mailto:info@biosyn-ph.com">info@biosyn-ph.com</a>
           <span class="footer-static">Cairo, Egypt</span>
         </div>
         <div class="footer-col footer-newsletter">
           <h5>Stay Updated</h5>
           <p>Get pipeline updates and company news.</p>
-          <form class="footer-form">
-            <input type="email" placeholder="your@email.com" required />
+          <form class="footer-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="newsletter" />
+            <p class="hidden-field"><label>Leave empty: <input name="bot-field" /></label></p>
+            <input type="email" name="email" placeholder="Your email" aria-label="Email address" autocomplete="email" required />
             <button type="submit" aria-label="Subscribe"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
           </form>
+          <p class="footer-form-msg" role="status" aria-live="polite"></p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -175,6 +174,6 @@
       </div>
     </div>
   </footer>
-  <script src="script.js" defer></script>
+  <script src="/script.js" defer></script>
 </body>
 </html>

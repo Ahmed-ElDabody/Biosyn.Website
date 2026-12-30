@@ -12,6 +12,9 @@ Biosyn Pharmaceuticals is a fast-growing Egyptian pharmaceutical company committ
 - `pipeline.html` — Development pipeline
 - `resources.html` — Treatment articles, guidelines, case studies
 - `contact.html` — Contact form & details
+- `newsroom.html`, `careers.html`, `partners.html`, `legal.html`, `404.html`
+- `articles/` — Resource articles (same header, footer and styles as the site)
+- `_headers` / `_redirects` — Netlify settings
 - `styles.css` / `page.css` — Stylesheets
 - `script.js` — Shared JavaScript
 - `assets/` — Images and logos
